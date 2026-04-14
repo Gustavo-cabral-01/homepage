@@ -26,8 +26,7 @@ class _CreateAccountState extends State<CreateAccount> {
       return false;
     }
 
-    // "ejrgeek@gmail.com"
-    // ["ejrgeek", "gmail.com"]
+    
     List<String> dominios = ["gmail.com", "outlook.com", "bol.com"];
     List<String> pattern = email.split("@");
     String emailDominio = pattern[1];
@@ -36,22 +35,22 @@ class _CreateAccountState extends State<CreateAccount> {
   }
 
   bool _validarTelefone(String telefone) {
-    // regra: deve possuir 11 digitos
+    
     return telefone.length == 11;
   }
 
   bool _validarNome(String nome) {
-    // regra: deve possuir no minimo 3 letras
+    
     return nome.split(" ")[0].length >= 3;
   }
 
   bool _validarSenha(String senha) {
-    // regra: deve possuir no minimo 8 caracteres
+    
     return senha.trim().length >= 8;
   }
 
   bool _validarSenhasIguais(String senha, String confirmacao) {
-    // regra: deve verificar se as senhas são correspondentes
+    
     return senha == confirmacao;
   }
 
@@ -70,9 +69,9 @@ class _CreateAccountState extends State<CreateAccount> {
               child: Column(
                 mainAxisAlignment: .center,
                 children: [
-                  //
+                  
                   FlutterLogo(size: 100),
-                  //
+                  
                   TextFormField(
                     controller: _name,
                     validator: (value) {
@@ -87,9 +86,9 @@ class _CreateAccountState extends State<CreateAccount> {
                       hintText: "Digite seu nome",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _email,
                     validator: (value) {
@@ -105,9 +104,9 @@ class _CreateAccountState extends State<CreateAccount> {
                       hintText: "Digite seu e-mail",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _phone,
                     validator: (value) {
@@ -123,9 +122,9 @@ class _CreateAccountState extends State<CreateAccount> {
                       hintText: "Digite seu Telefone",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _password,
                     obscureText: _hidePassword,
@@ -153,9 +152,9 @@ class _CreateAccountState extends State<CreateAccount> {
                       hintText: "Digite sua senha",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _confirmPassword,
                     obscureText: _hidePassword,
@@ -190,11 +189,11 @@ class _CreateAccountState extends State<CreateAccount> {
                       hintText: "Confirme sua senha",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   ElevatedButton(
                     onPressed: () async {
                       if (_formKey.currentState!.validate()) {
@@ -230,9 +229,7 @@ class _CreateAccountState extends State<CreateAccount> {
                             style: TextStyle(color: Colors.white),
                           ),
                   ),
-                  //
-                  //
-                  //
+                  
                 ],
               ),
             ),

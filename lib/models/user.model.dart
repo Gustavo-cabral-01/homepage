@@ -1,5 +1,5 @@
 class Usuario {
-  // nome, email, telefone, senha
+  
   String nome;
   String email;
   String telefone;

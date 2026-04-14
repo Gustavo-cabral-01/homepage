@@ -23,7 +23,7 @@ class _LoginPageState extends State<LoginPage> {
 
   @override
   void dispose() {
-    // TODO: implement dispose
+    
     super.dispose();
   }
 
@@ -39,11 +39,11 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisAlignment: .center,
                 children: [
-                  //
+                  
                   FlutterLogo(size: 100),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _login,
                     validator: (value) {
@@ -61,9 +61,9 @@ class _LoginPageState extends State<LoginPage> {
                       hintText: "Digite seu e-mail ou telefone",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   TextFormField(
                     controller: _password,
                     obscureText: _hidePassowrd,
@@ -91,9 +91,9 @@ class _LoginPageState extends State<LoginPage> {
                       hintText: "Digite sua senha",
                     ),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   ElevatedButton(
                     onPressed: () async {
                       if (_formKey.currentState!.validate()) {
@@ -134,23 +134,6 @@ class _LoginPageState extends State<LoginPage> {
                           );
                         }
 
-                        /*
-                        showDialog(
-                          context: context, 
-                          builder: (context) => AlertDialog(
-                            title: Text("Realizando Login"),
-                            content: SizedBox(
-                              height: 100,
-                              child: Center(
-                                  child: CircularProgressIndicator(),
-                              ),
-                            ),
-                          )
-                        );*/
-
-                        /* ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(content: Text("Realizando Login"))
-                        ); */
                       }
                     },
                     style: ButtonStyle(
@@ -161,9 +144,9 @@ class _LoginPageState extends State<LoginPage> {
                         ? CircularProgressIndicator(color: Colors.white)
                         : Text("ENTRAR", style: TextStyle(color: Colors.white)),
                   ),
-                  //
+                  
                   SizedBox(height: 16),
-                  //
+                  
                   ElevatedButton(
                     onPressed: () {
                       Navigator.push(
@@ -182,9 +165,7 @@ class _LoginPageState extends State<LoginPage> {
                       style: TextStyle(color: Colors.white),
                     ),
                   ),
-                  //
-                  //
-                  //
+                  
                 ],
               ),
             ),

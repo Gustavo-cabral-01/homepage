@@ -45,7 +45,7 @@ class _HomePageState extends State<HomePage> {
 
   @override
   void initState() {
-    // TODO: implement initState
+    
     recuperarUsuario();
     super.initState();
   }
@@ -53,14 +53,14 @@ class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //
+      
       appBar: AppBar(
         title: Text("Bem-vinde, $nomeUsuario"),
         backgroundColor: Colors.amber,
         elevation: 6,
         shadowColor: Colors.black,
       ),
-      //
+      
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(16.0),
@@ -81,7 +81,7 @@ class _HomePageState extends State<HomePage> {
                         ),
                         trailing: const Icon(Icons.arrow_forward_ios, size: 16),
                         onTap: () {
-                          // Navegação para a tela de detalhes
+                          
                           Navigator.push(
                             context,
                             MaterialPageRoute(
